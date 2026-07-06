@@ -1,0 +1,949 @@
+{
+ "source_url": "https://starknet.io/wp1",
+ "final_url": "https://app.notion.com/p/starkware/StarkWare-Wolf-Pack-League-the-Starknet-Community-Engagement-Program-2dcd3e3277fc4372bb5d2de36ca05c05?showMoveTo=true&saveParent=true&__dm_a=1",
+ "fetched_at": "2026-07-06T13:56:44+00:00",
+ "table_last_edited_ms": 1781078954747,
+ "columns_note": "rank derived from table row order (the source table shows no rank column)",
+ "entries": [
+  {
+   "rank": 1,
+   "identifier": "nejc",
+   "wpl_id": "N3JX1",
+   "may": 7.68,
+   "leaderboard_april": 11728,
+   "leaderboard_may": 11735,
+   "tier": "Shadow Wolf 9240",
+   "new_tier": null
+  },
+  {
+   "rank": 2,
+   "identifier": "Cudan",
+   "wpl_id": "B0L3X7",
+   "may": 144,
+   "leaderboard_april": 11061,
+   "leaderboard_may": 11205,
+   "tier": "Shadow Wolf 9240",
+   "new_tier": null
+  },
+  {
+   "rank": 3,
+   "identifier": "nurstar",
+   "wpl_id": "NUR57R",
+   "may": 4.8,
+   "leaderboard_april": 10210,
+   "leaderboard_may": 10215,
+   "tier": "Shadow Wolf 9240",
+   "new_tier": null
+  },
+  {
+   "rank": 4,
+   "identifier": "lordcumberlord",
+   "wpl_id": "L0RDCL",
+   "may": 105.6,
+   "leaderboard_april": 10100,
+   "leaderboard_may": 10206,
+   "tier": "Shadow Wolf 9240",
+   "new_tier": null
+  },
+  {
+   "rank": 5,
+   "identifier": "calcutator",
+   "wpl_id": "C4LCV7",
+   "may": 7.7,
+   "leaderboard_april": 9187,
+   "leaderboard_may": 9195,
+   "tier": "Fire Wolf 6930",
+   "new_tier": null
+  },
+  {
+   "rank": 6,
+   "identifier": "juanfueyo",
+   "wpl_id": "JUFU3YO",
+   "may": 164.88,
+   "leaderboard_april": 8415,
+   "leaderboard_may": 8580,
+   "tier": "Fire Wolf 6930",
+   "new_tier": null
+  },
+  {
+   "rank": 7,
+   "identifier": "tsubasap2e",
+   "wpl_id": "T5UB2E",
+   "may": 54.208,
+   "leaderboard_april": 8138,
+   "leaderboard_may": 8193,
+   "tier": "Fire Wolf 6930",
+   "new_tier": null
+  },
+  {
+   "rank": 8,
+   "identifier": "maxxng",
+   "wpl_id": "M4XXNGG",
+   "may": 24.32,
+   "leaderboard_april": 8138,
+   "leaderboard_may": 8163,
+   "tier": "Fire Wolf 6930",
+   "new_tier": null
+  },
+  {
+   "rank": 9,
+   "identifier": "yoyo.stark",
+   "wpl_id": "Y0Y057",
+   "may": 84,
+   "leaderboard_april": 7723,
+   "leaderboard_may": 7807,
+   "tier": "Fire Wolf 6930",
+   "new_tier": null
+  },
+  {
+   "rank": 10,
+   "identifier": "Baseddesigner",
+   "wpl_id": "B453D3S",
+   "may": 48,
+   "leaderboard_april": 7386,
+   "leaderboard_may": 7434,
+   "tier": "Fire Wolf 6930",
+   "new_tier": null
+  },
+  {
+   "rank": 11,
+   "identifier": "samrendra.singh",
+   "wpl_id": "S4MR3N",
+   "may": 12.96,
+   "leaderboard_april": 7274,
+   "leaderboard_may": 7287,
+   "tier": "Fire Wolf 6930",
+   "new_tier": null
+  },
+  {
+   "rank": 12,
+   "identifier": "karlostoteles",
+   "wpl_id": "K4RL057",
+   "may": 39.2,
+   "leaderboard_april": 6971,
+   "leaderboard_may": 7010,
+   "tier": "Fire Wolf 6930",
+   "new_tier": null
+  },
+  {
+   "rank": 13,
+   "identifier": "buremo",
+   "wpl_id": "BVR3M0",
+   "may": 46.05,
+   "leaderboard_april": 6645,
+   "leaderboard_may": 6691,
+   "tier": "Celestial Wolf 4950",
+   "new_tier": null
+  },
+  {
+   "rank": 14,
+   "identifier": "nehkee",
+   "wpl_id": "N3HK33",
+   "may": 9.84,
+   "leaderboard_april": 6509,
+   "leaderboard_may": 6519,
+   "tier": "Celestial Wolf 4950",
+   "new_tier": null
+  },
+  {
+   "rank": 15,
+   "identifier": "julia457",
+   "wpl_id": "JUL145",
+   "may": 0.92,
+   "leaderboard_april": 6109,
+   "leaderboard_may": 6110,
+   "tier": "Celestial Wolf 4950",
+   "new_tier": null
+  },
+  {
+   "rank": 16,
+   "identifier": "0xredman",
+   "wpl_id": "0XR3D5",
+   "may": 8.96,
+   "leaderboard_april": 5874,
+   "leaderboard_may": 5883,
+   "tier": "Celestial Wolf 4950",
+   "new_tier": null
+  },
+  {
+   "rank": 17,
+   "identifier": "MemeeJunkie",
+   "wpl_id": "M3M3J",
+   "may": 1.12,
+   "leaderboard_april": 5341,
+   "leaderboard_may": 5342,
+   "tier": "Celestial Wolf 4950",
+   "new_tier": null
+  },
+  {
+   "rank": 18,
+   "identifier": "raizo007.",
+   "wpl_id": "R41Z007",
+   "may": 10.56,
+   "leaderboard_april": 5235,
+   "leaderboard_may": 5246,
+   "tier": "Celestial Wolf 4950",
+   "new_tier": null
+  },
+  {
+   "rank": 19,
+   "identifier": "marc",
+   "wpl_id": "VM4RC",
+   "may": 142.48,
+   "leaderboard_april": 5008,
+   "leaderboard_may": 5150,
+   "tier": "Celestial Wolf 4950",
+   "new_tier": null
+  },
+  {
+   "rank": 20,
+   "identifier": "alex_pashevich",
+   "wpl_id": "4L3XP4",
+   "may": 2.32,
+   "leaderboard_april": 5083,
+   "leaderboard_may": 5085,
+   "tier": "Celestial Wolf 4950",
+   "new_tier": null
+  },
+  {
+   "rank": 21,
+   "identifier": "akiraonstarknet",
+   "wpl_id": "4K1R40N",
+   "may": 54.72,
+   "leaderboard_april": 4987,
+   "leaderboard_may": 5042,
+   "tier": "Celestial Wolf 4950",
+   "new_tier": null
+  },
+  {
+   "rank": 22,
+   "identifier": "gtf.eth_78846",
+   "wpl_id": "G7F7H7",
+   "may": 1.14,
+   "leaderboard_april": 4690,
+   "leaderboard_may": 4691,
+   "tier": "Gray Wolf 3300",
+   "new_tier": null
+  },
+  {
+   "rank": 23,
+   "identifier": "nadai02010",
+   "wpl_id": "N4D4I2",
+   "may": 45.15,
+   "leaderboard_april": 4589,
+   "leaderboard_may": 4634,
+   "tier": "Gray Wolf 3300",
+   "new_tier": null
+  },
+  {
+   "rank": 24,
+   "identifier": "Sefirot",
+   "wpl_id": "S3F1R0T",
+   "may": 84.208,
+   "leaderboard_april": 4348,
+   "leaderboard_may": 4433,
+   "tier": "Gray Wolf 3300",
+   "new_tier": null
+  },
+  {
+   "rank": 25,
+   "identifier": "haroldtrk",
+   "wpl_id": "H4R0LDT",
+   "may": 73.68,
+   "leaderboard_april": 4354,
+   "leaderboard_may": 4427,
+   "tier": "Gray Wolf 3300",
+   "new_tier": null
+  },
+  {
+   "rank": 26,
+   "identifier": "ollie.eth",
+   "wpl_id": "01137H",
+   "may": 1.28,
+   "leaderboard_april": 4374,
+   "leaderboard_may": 4375,
+   "tier": "Gray Wolf 3300",
+   "new_tier": null
+  },
+  {
+   "rank": 27,
+   "identifier": "Mentor",
+   "wpl_id": "M3NT0",
+   "may": 22.4,
+   "leaderboard_april": 4320,
+   "leaderboard_may": 4342,
+   "tier": "Gray Wolf 3300",
+   "new_tier": null
+  },
+  {
+   "rank": 28,
+   "identifier": "hq2403",
+   "wpl_id": "HQ2403_",
+   "may": 161.12,
+   "leaderboard_april": 4146,
+   "leaderboard_may": 4307,
+   "tier": "Gray Wolf 3300",
+   "new_tier": null
+  },
+  {
+   "rank": 29,
+   "identifier": "fafqt",
+   "wpl_id": "F4FQT12",
+   "may": 43.2,
+   "leaderboard_april": 3947,
+   "leaderboard_may": 3990,
+   "tier": "Gray Wolf 3300",
+   "new_tier": null
+  },
+  {
+   "rank": 30,
+   "identifier": "Tunn1790",
+   "wpl_id": "7UNN1",
+   "may": 20.2,
+   "leaderboard_april": 3878,
+   "leaderboard_may": 3898,
+   "tier": "Gray Wolf 3300",
+   "new_tier": null
+  },
+  {
+   "rank": 31,
+   "identifier": "raschel",
+   "wpl_id": "R45CH",
+   "may": 14.4,
+   "leaderboard_april": 3764,
+   "leaderboard_may": 3778,
+   "tier": "Gray Wolf 3300",
+   "new_tier": null
+  },
+  {
+   "rank": 32,
+   "identifier": "agrozold",
+   "wpl_id": "4GR0Z1",
+   "may": 30.72,
+   "leaderboard_april": 3670,
+   "leaderboard_may": 3701,
+   "tier": "Gray Wolf 3300",
+   "new_tier": null
+  },
+  {
+   "rank": 33,
+   "identifier": "Highheat",
+   "wpl_id": "H1GHH34",
+   "may": 21.84,
+   "leaderboard_april": 3662,
+   "leaderboard_may": 3684,
+   "tier": "Gray Wolf 3300",
+   "new_tier": null
+  },
+  {
+   "rank": 34,
+   "identifier": "tony.stark",
+   "wpl_id": "T0N7Y5",
+   "may": 6.4,
+   "leaderboard_april": 3598,
+   "leaderboard_may": 3604,
+   "tier": "Gray Wolf 3300",
+   "new_tier": null
+  },
+  {
+   "rank": 35,
+   "identifier": "hamd1st",
+   "wpl_id": "H4MD15",
+   "may": 0.96,
+   "leaderboard_april": 3562,
+   "leaderboard_may": 3563,
+   "tier": "Gray Wolf 3300",
+   "new_tier": null
+  },
+  {
+   "rank": 36,
+   "identifier": "Calebux",
+   "wpl_id": "C4L3B0",
+   "may": 0.84,
+   "leaderboard_april": 3428,
+   "leaderboard_may": 3429,
+   "tier": "Gray Wolf 3300",
+   "new_tier": null
+  },
+  {
+   "rank": 37,
+   "identifier": "crypto.stark",
+   "wpl_id": "CRYP70",
+   "may": 1.016,
+   "leaderboard_april": 3296,
+   "leaderboard_may": 3297,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 38,
+   "identifier": "evans007",
+   "wpl_id": "3V4N07",
+   "may": 0.592,
+   "leaderboard_april": 3276,
+   "leaderboard_may": 3277,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 39,
+   "identifier": "OutSmth",
+   "wpl_id": "0U75MTH",
+   "may": 7.2,
+   "leaderboard_april": 2975,
+   "leaderboard_may": 2982,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 40,
+   "identifier": "recipromancer",
+   "wpl_id": "R3C1PR",
+   "may": 1.6,
+   "leaderboard_april": 2972,
+   "leaderboard_may": 2974,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 41,
+   "identifier": "degenx_renegade",
+   "wpl_id": "D3G3N",
+   "may": 0.048,
+   "leaderboard_april": 2931,
+   "leaderboard_may": 2931,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 42,
+   "identifier": "alexiaai",
+   "wpl_id": "4L3X14",
+   "may": 1.6224,
+   "leaderboard_april": 2923,
+   "leaderboard_may": 2925,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 43,
+   "identifier": "0xendrit",
+   "wpl_id": "3NDR",
+   "may": 12.8,
+   "leaderboard_april": 2837,
+   "leaderboard_may": 2850,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 44,
+   "identifier": "oshioke_salaki",
+   "wpl_id": "05H10K",
+   "may": 0.3072,
+   "leaderboard_april": 2760,
+   "leaderboard_may": 2760,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 45,
+   "identifier": "khemmie_ray",
+   "wpl_id": "KH3M13",
+   "may": 6.16,
+   "leaderboard_april": 2638,
+   "leaderboard_may": 2644,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 46,
+   "identifier": "uche3084",
+   "wpl_id": "UCH33",
+   "may": 99.84,
+   "leaderboard_april": 2464,
+   "leaderboard_may": 2563,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 47,
+   "identifier": "phil26",
+   "wpl_id": "PH1L26",
+   "may": 41.76,
+   "leaderboard_april": 2418,
+   "leaderboard_may": 2460,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 48,
+   "identifier": "Greek",
+   "wpl_id": "GR33K",
+   "may": 4,
+   "leaderboard_april": 2241,
+   "leaderboard_may": 2245,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 49,
+   "identifier": "nick_you_",
+   "wpl_id": "N1CKY0",
+   "may": 1.28,
+   "leaderboard_april": 2217,
+   "leaderboard_may": 2219,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 50,
+   "identifier": "DmytSin",
+   "wpl_id": "DMY75IN",
+   "may": 24.96,
+   "leaderboard_april": 2006,
+   "leaderboard_may": 2031,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 51,
+   "identifier": "JavyTechy",
+   "wpl_id": "J4VYT3C",
+   "may": 4.96,
+   "leaderboard_april": 2003,
+   "leaderboard_may": 2008,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 52,
+   "identifier": "0xSimeon",
+   "wpl_id": "0XS1M34",
+   "may": 0.8,
+   "leaderboard_april": 2003,
+   "leaderboard_may": 2003,
+   "tier": "Arctic Wolf 1980",
+   "new_tier": null
+  },
+  {
+   "rank": 53,
+   "identifier": "gaetbout",
+   "wpl_id": "G43T8U",
+   "may": 1.6,
+   "leaderboard_april": 1959,
+   "leaderboard_may": 1961,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 54,
+   "identifier": "antoine_argent.xyz",
+   "wpl_id": "4NT01N",
+   "may": 3.6,
+   "leaderboard_april": 1948,
+   "leaderboard_may": 1952,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 55,
+   "identifier": "KaCaGo",
+   "wpl_id": "K4C4G0",
+   "may": 36.8,
+   "leaderboard_april": 1890,
+   "leaderboard_may": 1927,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 56,
+   "identifier": "aluxe_",
+   "wpl_id": "4LUX3",
+   "may": 31.68,
+   "leaderboard_april": 1895,
+   "leaderboard_may": 1927,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 57,
+   "identifier": "sakshimishra_",
+   "wpl_id": "54K5H",
+   "may": 44.8,
+   "leaderboard_april": 1819,
+   "leaderboard_may": 1864,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 58,
+   "identifier": "Zoccazica",
+   "wpl_id": "Z0CC4Z",
+   "may": 18.72,
+   "leaderboard_april": 1680,
+   "leaderboard_may": 1699,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 59,
+   "identifier": "koi_sats",
+   "wpl_id": "K015AT5",
+   "may": 3.2,
+   "leaderboard_april": 1653,
+   "leaderboard_may": 1656,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 60,
+   "identifier": "eito1951",
+   "wpl_id": "31T0F1V",
+   "may": 10.72,
+   "leaderboard_april": 1638,
+   "leaderboard_may": 1649,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 61,
+   "identifier": "senku_stark",
+   "wpl_id": "53NKU5",
+   "may": 14.4,
+   "leaderboard_april": 1615,
+   "leaderboard_may": 1629,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 62,
+   "identifier": "gabecartridge",
+   "wpl_id": "G4B3CR",
+   "may": 1.6,
+   "leaderboard_april": 1587,
+   "leaderboard_may": 1589,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 63,
+   "identifier": "0xabout",
+   "wpl_id": "0X4B0UT",
+   "may": 0.32,
+   "leaderboard_april": 1587,
+   "leaderboard_may": 1587,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 64,
+   "identifier": "2cosmonautes",
+   "wpl_id": "2C05MN",
+   "may": 1.6,
+   "leaderboard_april": 1561,
+   "leaderboard_may": 1563,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 65,
+   "identifier": "auri_0x",
+   "wpl_id": "4UR10XX",
+   "may": 10.4,
+   "leaderboard_april": 1546,
+   "leaderboard_may": 1556,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 66,
+   "identifier": "jc3910",
+   "wpl_id": "JC391X",
+   "may": 79.5,
+   "leaderboard_april": 1377,
+   "leaderboard_may": 1457,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 67,
+   "identifier": "kenzman",
+   "wpl_id": "K3NZM",
+   "may": 5.76,
+   "leaderboard_april": 1437,
+   "leaderboard_may": 1442,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 68,
+   "identifier": "gruglikesrocks",
+   "wpl_id": "GRUG1K3",
+   "may": 9.6,
+   "leaderboard_april": 1430,
+   "leaderboard_may": 1440,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 69,
+   "identifier": "Vlladezy",
+   "wpl_id": "V114D3ZY",
+   "may": 2.08,
+   "leaderboard_april": 1354,
+   "leaderboard_may": 1356,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 70,
+   "identifier": "hashvalue",
+   "wpl_id": "H45HV4",
+   "may": 11.2,
+   "leaderboard_april": 1280,
+   "leaderboard_may": 1291,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 71,
+   "identifier": "casweeney#8557",
+   "wpl_id": "C45W3",
+   "may": 1.2,
+   "leaderboard_april": 1191,
+   "leaderboard_may": 1192,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 72,
+   "identifier": "OnchainGuruu",
+   "wpl_id": "0CH41N",
+   "may": 3.12,
+   "leaderboard_april": 1161,
+   "leaderboard_may": 1164,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 73,
+   "identifier": "flaxsed",
+   "wpl_id": "FL4X53D",
+   "may": 11.16,
+   "leaderboard_april": 1137,
+   "leaderboard_may": 1148,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 74,
+   "identifier": "DefiMad_man",
+   "wpl_id": "D3F1M4",
+   "may": 1.28,
+   "leaderboard_april": 1035,
+   "leaderboard_may": 1037,
+   "tier": "Red Wolf 990",
+   "new_tier": null
+  },
+  {
+   "rank": 75,
+   "identifier": "Djani",
+   "wpl_id": "DJ4N1",
+   "may": 2.4,
+   "leaderboard_april": 914,
+   "leaderboard_may": 916,
+   "tier": "Puppy 330",
+   "new_tier": null
+  },
+  {
+   "rank": 76,
+   "identifier": "firat_yt",
+   "wpl_id": "F1R47Y",
+   "may": 4.752,
+   "leaderboard_april": 892,
+   "leaderboard_may": 897,
+   "tier": "Puppy 330",
+   "new_tier": null
+  },
+  {
+   "rank": 77,
+   "identifier": "web3gurung",
+   "wpl_id": "W3B3GR",
+   "may": 1.6,
+   "leaderboard_april": 811,
+   "leaderboard_may": 813,
+   "tier": "Puppy 330",
+   "new_tier": null
+  },
+  {
+   "rank": 78,
+   "identifier": "aleksander100",
+   "wpl_id": "4L3K51",
+   "may": 0.48,
+   "leaderboard_april": 667,
+   "leaderboard_may": 667,
+   "tier": "Puppy 330",
+   "new_tier": null
+  },
+  {
+   "rank": 79,
+   "identifier": "mataleone",
+   "wpl_id": "M4T4L3",
+   "may": 3.2,
+   "leaderboard_april": 564,
+   "leaderboard_may": 567,
+   "tier": "Puppy 330",
+   "new_tier": null
+  },
+  {
+   "rank": 80,
+   "identifier": "nggax100",
+   "wpl_id": "N6G4X1",
+   "may": 1.6,
+   "leaderboard_april": 513,
+   "leaderboard_may": 515,
+   "tier": "Puppy 330",
+   "new_tier": null
+  },
+  {
+   "rank": 81,
+   "identifier": "Emre",
+   "wpl_id": "3MR3",
+   "may": 2.4,
+   "leaderboard_april": 476,
+   "leaderboard_may": 478,
+   "tier": "Puppy 330",
+   "new_tier": null
+  },
+  {
+   "rank": 82,
+   "identifier": "BirthdayBoi",
+   "wpl_id": "B1RTH",
+   "may": 62.5,
+   "leaderboard_april": 351,
+   "leaderboard_may": 414,
+   "tier": "Puppy 330",
+   "new_tier": "Puppy 330"
+  },
+  {
+   "rank": 83,
+   "identifier": "reemjie76",
+   "wpl_id": "R33MJ1",
+   "may": 44.928,
+   "leaderboard_april": 243,
+   "leaderboard_may": 288,
+   "tier": null,
+   "new_tier": null
+  },
+  {
+   "rank": 84,
+   "identifier": "0xzenitsu",
+   "wpl_id": "0XZ3N1",
+   "may": 18.56,
+   "leaderboard_april": 233,
+   "leaderboard_may": 252,
+   "tier": null,
+   "new_tier": null
+  },
+  {
+   "rank": 85,
+   "identifier": "jejom43",
+   "wpl_id": "J3J0M4",
+   "may": 2,
+   "leaderboard_april": 248,
+   "leaderboard_may": 250,
+   "tier": null,
+   "new_tier": null
+  },
+  {
+   "rank": 86,
+   "identifier": "kawaka_a",
+   "wpl_id": "K4W4K4",
+   "may": 4,
+   "leaderboard_april": 219,
+   "leaderboard_may": 223,
+   "tier": null,
+   "new_tier": null
+  },
+  {
+   "rank": 87,
+   "identifier": "behtin",
+   "wpl_id": "B3H71N",
+   "may": 3.2,
+   "leaderboard_april": 201,
+   "leaderboard_may": 204,
+   "tier": null,
+   "new_tier": null
+  },
+  {
+   "rank": 88,
+   "identifier": "weee444",
+   "wpl_id": "W3334",
+   "may": 1.6,
+   "leaderboard_april": 176,
+   "leaderboard_may": 178,
+   "tier": null,
+   "new_tier": null
+  },
+  {
+   "rank": 89,
+   "identifier": "jonaso55",
+   "wpl_id": "J0N4S5",
+   "may": 4.8,
+   "leaderboard_april": 166,
+   "leaderboard_may": 171,
+   "tier": null,
+   "new_tier": null
+  },
+  {
+   "rank": 90,
+   "identifier": "only1temmy.",
+   "wpl_id": "01T3MY",
+   "may": 1.6,
+   "leaderboard_april": 122,
+   "leaderboard_may": 124,
+   "tier": null,
+   "new_tier": null
+  },
+  {
+   "rank": 91,
+   "identifier": "mr.karahanli_emre_",
+   "wpl_id": "M7K4R4",
+   "may": 1.6,
+   "leaderboard_april": 96,
+   "leaderboard_may": 98,
+   "tier": null,
+   "new_tier": null
+  },
+  {
+   "rank": 92,
+   "identifier": "tadev0",
+   "wpl_id": "T4D3V01",
+   "may": 0.8,
+   "leaderboard_april": 85,
+   "leaderboard_may": 86,
+   "tier": null,
+   "new_tier": null
+  },
+  {
+   "rank": 93,
+   "identifier": "Fortizo#0",
+   "wpl_id": "F0R7Z0",
+   "may": 1.6,
+   "leaderboard_april": 50,
+   "leaderboard_may": 52,
+   "tier": null,
+   "new_tier": null
+  },
+  {
+   "rank": 94,
+   "identifier": "mrtcn.eth",
+   "wpl_id": "MRTCN3T",
+   "may": 0.8,
+   "leaderboard_april": 39,
+   "leaderboard_may": 40,
+   "tier": null,
+   "new_tier": null
+  }
+ ]
+}

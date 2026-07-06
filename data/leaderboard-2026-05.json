@@ -1,0 +1,948 @@
+{
+ "source_url": "https://starknet.io/wp1",
+ "final_url": "https://app.notion.com/p/starkware/StarkWare-Wolf-Pack-League-the-Starknet-Community-Engagement-Program-2dcd3e3277fc4372bb5d2de36ca05c05",
+ "fetched_at_note": "Section heading 'Leaderboard May' (latest board on page; points/tiers updated monthly). Notion page last edited 2026-06-10T08:09:11.429000+00:00; leaderboard table block last edited 2026-06-10T08:09:14.747000+00:00. Fetched 2026-07-06 via Notion public v3 loadCachedPageChunkV2 API.",
+ "columns_note": "'points_earned_may' = points gained during May; 'cumulative_points_april'/'cumulative_points_may' = running totals; tier shown with its point threshold; 'new_tier_reached' filled only when a new tier was hit this cycle. Rank derived from table order (sorted by cumulative May points, descending).",
+ "entries": [
+  {
+   "rank": 1,
+   "identifier": "nejc",
+   "wpl_id": "N3JX1",
+   "points_earned_may": 7.68,
+   "cumulative_points_april": 11728,
+   "cumulative_points_may": 11735,
+   "tier": "Shadow Wolf 9240",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 2,
+   "identifier": "Cudan",
+   "wpl_id": "B0L3X7",
+   "points_earned_may": 144,
+   "cumulative_points_april": 11061,
+   "cumulative_points_may": 11205,
+   "tier": "Shadow Wolf 9240",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 3,
+   "identifier": "nurstar",
+   "wpl_id": "NUR57R",
+   "points_earned_may": 4.8,
+   "cumulative_points_april": 10210,
+   "cumulative_points_may": 10215,
+   "tier": "Shadow Wolf 9240",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 4,
+   "identifier": "lordcumberlord",
+   "wpl_id": "L0RDCL",
+   "points_earned_may": 105.6,
+   "cumulative_points_april": 10100,
+   "cumulative_points_may": 10206,
+   "tier": "Shadow Wolf 9240",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 5,
+   "identifier": "calcutator",
+   "wpl_id": "C4LCV7",
+   "points_earned_may": 7.7,
+   "cumulative_points_april": 9187,
+   "cumulative_points_may": 9195,
+   "tier": "Fire Wolf 6930",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 6,
+   "identifier": "juanfueyo",
+   "wpl_id": "JUFU3YO",
+   "points_earned_may": 164.88,
+   "cumulative_points_april": 8415,
+   "cumulative_points_may": 8580,
+   "tier": "Fire Wolf 6930",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 7,
+   "identifier": "tsubasap2e",
+   "wpl_id": "T5UB2E",
+   "points_earned_may": 54.208,
+   "cumulative_points_april": 8138,
+   "cumulative_points_may": 8193,
+   "tier": "Fire Wolf 6930",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 8,
+   "identifier": "maxxng",
+   "wpl_id": "M4XXNGG",
+   "points_earned_may": 24.32,
+   "cumulative_points_april": 8138,
+   "cumulative_points_may": 8163,
+   "tier": "Fire Wolf 6930",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 9,
+   "identifier": "yoyo.stark",
+   "wpl_id": "Y0Y057",
+   "points_earned_may": 84,
+   "cumulative_points_april": 7723,
+   "cumulative_points_may": 7807,
+   "tier": "Fire Wolf 6930",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 10,
+   "identifier": "Baseddesigner",
+   "wpl_id": "B453D3S",
+   "points_earned_may": 48,
+   "cumulative_points_april": 7386,
+   "cumulative_points_may": 7434,
+   "tier": "Fire Wolf 6930",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 11,
+   "identifier": "samrendra.singh",
+   "wpl_id": "S4MR3N",
+   "points_earned_may": 12.96,
+   "cumulative_points_april": 7274,
+   "cumulative_points_may": 7287,
+   "tier": "Fire Wolf 6930",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 12,
+   "identifier": "karlostoteles",
+   "wpl_id": "K4RL057",
+   "points_earned_may": 39.2,
+   "cumulative_points_april": 6971,
+   "cumulative_points_may": 7010,
+   "tier": "Fire Wolf 6930",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 13,
+   "identifier": "buremo",
+   "wpl_id": "BVR3M0",
+   "points_earned_may": 46.05,
+   "cumulative_points_april": 6645,
+   "cumulative_points_may": 6691,
+   "tier": "Celestial Wolf 4950",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 14,
+   "identifier": "nehkee",
+   "wpl_id": "N3HK33",
+   "points_earned_may": 9.84,
+   "cumulative_points_april": 6509,
+   "cumulative_points_may": 6519,
+   "tier": "Celestial Wolf 4950",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 15,
+   "identifier": "julia457",
+   "wpl_id": "JUL145",
+   "points_earned_may": 0.92,
+   "cumulative_points_april": 6109,
+   "cumulative_points_may": 6110,
+   "tier": "Celestial Wolf 4950",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 16,
+   "identifier": "0xredman",
+   "wpl_id": "0XR3D5",
+   "points_earned_may": 8.96,
+   "cumulative_points_april": 5874,
+   "cumulative_points_may": 5883,
+   "tier": "Celestial Wolf 4950",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 17,
+   "identifier": "MemeeJunkie",
+   "wpl_id": "M3M3J",
+   "points_earned_may": 1.12,
+   "cumulative_points_april": 5341,
+   "cumulative_points_may": 5342,
+   "tier": "Celestial Wolf 4950",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 18,
+   "identifier": "raizo007.",
+   "wpl_id": "R41Z007",
+   "points_earned_may": 10.56,
+   "cumulative_points_april": 5235,
+   "cumulative_points_may": 5246,
+   "tier": "Celestial Wolf 4950",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 19,
+   "identifier": "marc",
+   "wpl_id": "VM4RC",
+   "points_earned_may": 142.48,
+   "cumulative_points_april": 5008,
+   "cumulative_points_may": 5150,
+   "tier": "Celestial Wolf 4950",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 20,
+   "identifier": "alex_pashevich",
+   "wpl_id": "4L3XP4",
+   "points_earned_may": 2.32,
+   "cumulative_points_april": 5083,
+   "cumulative_points_may": 5085,
+   "tier": "Celestial Wolf 4950",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 21,
+   "identifier": "akiraonstarknet",
+   "wpl_id": "4K1R40N",
+   "points_earned_may": 54.72,
+   "cumulative_points_april": 4987,
+   "cumulative_points_may": 5042,
+   "tier": "Celestial Wolf 4950",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 22,
+   "identifier": "gtf.eth_78846",
+   "wpl_id": "G7F7H7",
+   "points_earned_may": 1.14,
+   "cumulative_points_april": 4690,
+   "cumulative_points_may": 4691,
+   "tier": "Gray Wolf 3300",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 23,
+   "identifier": "nadai02010",
+   "wpl_id": "N4D4I2",
+   "points_earned_may": 45.15,
+   "cumulative_points_april": 4589,
+   "cumulative_points_may": 4634,
+   "tier": "Gray Wolf 3300",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 24,
+   "identifier": "Sefirot",
+   "wpl_id": "S3F1R0T",
+   "points_earned_may": 84.208,
+   "cumulative_points_april": 4348,
+   "cumulative_points_may": 4433,
+   "tier": "Gray Wolf 3300",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 25,
+   "identifier": "haroldtrk",
+   "wpl_id": "H4R0LDT",
+   "points_earned_may": 73.68,
+   "cumulative_points_april": 4354,
+   "cumulative_points_may": 4427,
+   "tier": "Gray Wolf 3300",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 26,
+   "identifier": "ollie.eth",
+   "wpl_id": "01137H",
+   "points_earned_may": 1.28,
+   "cumulative_points_april": 4374,
+   "cumulative_points_may": 4375,
+   "tier": "Gray Wolf 3300",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 27,
+   "identifier": "Mentor",
+   "wpl_id": "M3NT0",
+   "points_earned_may": 22.4,
+   "cumulative_points_april": 4320,
+   "cumulative_points_may": 4342,
+   "tier": "Gray Wolf 3300",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 28,
+   "identifier": "hq2403",
+   "wpl_id": "HQ2403_",
+   "points_earned_may": 161.12,
+   "cumulative_points_april": 4146,
+   "cumulative_points_may": 4307,
+   "tier": "Gray Wolf 3300",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 29,
+   "identifier": "fafqt",
+   "wpl_id": "F4FQT12",
+   "points_earned_may": 43.2,
+   "cumulative_points_april": 3947,
+   "cumulative_points_may": 3990,
+   "tier": "Gray Wolf 3300",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 30,
+   "identifier": "Tunn1790",
+   "wpl_id": "7UNN1",
+   "points_earned_may": 20.2,
+   "cumulative_points_april": 3878,
+   "cumulative_points_may": 3898,
+   "tier": "Gray Wolf 3300",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 31,
+   "identifier": "raschel",
+   "wpl_id": "R45CH",
+   "points_earned_may": 14.4,
+   "cumulative_points_april": 3764,
+   "cumulative_points_may": 3778,
+   "tier": "Gray Wolf 3300",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 32,
+   "identifier": "agrozold",
+   "wpl_id": "4GR0Z1",
+   "points_earned_may": 30.72,
+   "cumulative_points_april": 3670,
+   "cumulative_points_may": 3701,
+   "tier": "Gray Wolf 3300",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 33,
+   "identifier": "Highheat",
+   "wpl_id": "H1GHH34",
+   "points_earned_may": 21.84,
+   "cumulative_points_april": 3662,
+   "cumulative_points_may": 3684,
+   "tier": "Gray Wolf 3300",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 34,
+   "identifier": "tony.stark",
+   "wpl_id": "T0N7Y5",
+   "points_earned_may": 6.4,
+   "cumulative_points_april": 3598,
+   "cumulative_points_may": 3604,
+   "tier": "Gray Wolf 3300",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 35,
+   "identifier": "hamd1st",
+   "wpl_id": "H4MD15",
+   "points_earned_may": 0.96,
+   "cumulative_points_april": 3562,
+   "cumulative_points_may": 3563,
+   "tier": "Gray Wolf 3300",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 36,
+   "identifier": "Calebux",
+   "wpl_id": "C4L3B0",
+   "points_earned_may": 0.84,
+   "cumulative_points_april": 3428,
+   "cumulative_points_may": 3429,
+   "tier": "Gray Wolf 3300",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 37,
+   "identifier": "crypto.stark",
+   "wpl_id": "CRYP70",
+   "points_earned_may": 1.016,
+   "cumulative_points_april": 3296,
+   "cumulative_points_may": 3297,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 38,
+   "identifier": "evans007",
+   "wpl_id": "3V4N07",
+   "points_earned_may": 0.592,
+   "cumulative_points_april": 3276,
+   "cumulative_points_may": 3277,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 39,
+   "identifier": "OutSmth",
+   "wpl_id": "0U75MTH",
+   "points_earned_may": 7.2,
+   "cumulative_points_april": 2975,
+   "cumulative_points_may": 2982,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 40,
+   "identifier": "recipromancer",
+   "wpl_id": "R3C1PR",
+   "points_earned_may": 1.6,
+   "cumulative_points_april": 2972,
+   "cumulative_points_may": 2974,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 41,
+   "identifier": "degenx_renegade",
+   "wpl_id": "D3G3N",
+   "points_earned_may": 0.048,
+   "cumulative_points_april": 2931,
+   "cumulative_points_may": 2931,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 42,
+   "identifier": "alexiaai",
+   "wpl_id": "4L3X14",
+   "points_earned_may": 1.6224,
+   "cumulative_points_april": 2923,
+   "cumulative_points_may": 2925,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 43,
+   "identifier": "0xendrit",
+   "wpl_id": "3NDR",
+   "points_earned_may": 12.8,
+   "cumulative_points_april": 2837,
+   "cumulative_points_may": 2850,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 44,
+   "identifier": "oshioke_salaki",
+   "wpl_id": "05H10K",
+   "points_earned_may": 0.3072,
+   "cumulative_points_april": 2760,
+   "cumulative_points_may": 2760,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 45,
+   "identifier": "khemmie_ray",
+   "wpl_id": "KH3M13",
+   "points_earned_may": 6.16,
+   "cumulative_points_april": 2638,
+   "cumulative_points_may": 2644,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 46,
+   "identifier": "uche3084",
+   "wpl_id": "UCH33",
+   "points_earned_may": 99.84,
+   "cumulative_points_april": 2464,
+   "cumulative_points_may": 2563,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 47,
+   "identifier": "phil26",
+   "wpl_id": "PH1L26",
+   "points_earned_may": 41.76,
+   "cumulative_points_april": 2418,
+   "cumulative_points_may": 2460,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 48,
+   "identifier": "Greek",
+   "wpl_id": "GR33K",
+   "points_earned_may": 4,
+   "cumulative_points_april": 2241,
+   "cumulative_points_may": 2245,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 49,
+   "identifier": "nick_you_",
+   "wpl_id": "N1CKY0",
+   "points_earned_may": 1.28,
+   "cumulative_points_april": 2217,
+   "cumulative_points_may": 2219,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 50,
+   "identifier": "DmytSin",
+   "wpl_id": "DMY75IN",
+   "points_earned_may": 24.96,
+   "cumulative_points_april": 2006,
+   "cumulative_points_may": 2031,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 51,
+   "identifier": "JavyTechy",
+   "wpl_id": "J4VYT3C",
+   "points_earned_may": 4.96,
+   "cumulative_points_april": 2003,
+   "cumulative_points_may": 2008,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 52,
+   "identifier": "0xSimeon",
+   "wpl_id": "0XS1M34",
+   "points_earned_may": 0.8,
+   "cumulative_points_april": 2003,
+   "cumulative_points_may": 2003,
+   "tier": "Arctic Wolf 1980",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 53,
+   "identifier": "gaetbout",
+   "wpl_id": "G43T8U",
+   "points_earned_may": 1.6,
+   "cumulative_points_april": 1959,
+   "cumulative_points_may": 1961,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 54,
+   "identifier": "antoine_argent.xyz",
+   "wpl_id": "4NT01N",
+   "points_earned_may": 3.6,
+   "cumulative_points_april": 1948,
+   "cumulative_points_may": 1952,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 55,
+   "identifier": "KaCaGo",
+   "wpl_id": "K4C4G0",
+   "points_earned_may": 36.8,
+   "cumulative_points_april": 1890,
+   "cumulative_points_may": 1927,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 56,
+   "identifier": "aluxe_",
+   "wpl_id": "4LUX3",
+   "points_earned_may": 31.68,
+   "cumulative_points_april": 1895,
+   "cumulative_points_may": 1927,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 57,
+   "identifier": "sakshimishra_",
+   "wpl_id": "54K5H",
+   "points_earned_may": 44.8,
+   "cumulative_points_april": 1819,
+   "cumulative_points_may": 1864,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 58,
+   "identifier": "Zoccazica",
+   "wpl_id": "Z0CC4Z",
+   "points_earned_may": 18.72,
+   "cumulative_points_april": 1680,
+   "cumulative_points_may": 1699,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 59,
+   "identifier": "koi_sats",
+   "wpl_id": "K015AT5",
+   "points_earned_may": 3.2,
+   "cumulative_points_april": 1653,
+   "cumulative_points_may": 1656,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 60,
+   "identifier": "eito1951",
+   "wpl_id": "31T0F1V",
+   "points_earned_may": 10.72,
+   "cumulative_points_april": 1638,
+   "cumulative_points_may": 1649,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 61,
+   "identifier": "senku_stark",
+   "wpl_id": "53NKU5",
+   "points_earned_may": 14.4,
+   "cumulative_points_april": 1615,
+   "cumulative_points_may": 1629,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 62,
+   "identifier": "gabecartridge",
+   "wpl_id": "G4B3CR",
+   "points_earned_may": 1.6,
+   "cumulative_points_april": 1587,
+   "cumulative_points_may": 1589,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 63,
+   "identifier": "0xabout",
+   "wpl_id": "0X4B0UT",
+   "points_earned_may": 0.32,
+   "cumulative_points_april": 1587,
+   "cumulative_points_may": 1587,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 64,
+   "identifier": "2cosmonautes",
+   "wpl_id": "2C05MN",
+   "points_earned_may": 1.6,
+   "cumulative_points_april": 1561,
+   "cumulative_points_may": 1563,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 65,
+   "identifier": "auri_0x",
+   "wpl_id": "4UR10XX",
+   "points_earned_may": 10.4,
+   "cumulative_points_april": 1546,
+   "cumulative_points_may": 1556,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 66,
+   "identifier": "jc3910",
+   "wpl_id": "JC391X",
+   "points_earned_may": 79.5,
+   "cumulative_points_april": 1377,
+   "cumulative_points_may": 1457,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 67,
+   "identifier": "kenzman",
+   "wpl_id": "K3NZM",
+   "points_earned_may": 5.76,
+   "cumulative_points_april": 1437,
+   "cumulative_points_may": 1442,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 68,
+   "identifier": "gruglikesrocks",
+   "wpl_id": "GRUG1K3",
+   "points_earned_may": 9.6,
+   "cumulative_points_april": 1430,
+   "cumulative_points_may": 1440,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 69,
+   "identifier": "Vlladezy",
+   "wpl_id": "V114D3ZY",
+   "points_earned_may": 2.08,
+   "cumulative_points_april": 1354,
+   "cumulative_points_may": 1356,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 70,
+   "identifier": "hashvalue",
+   "wpl_id": "H45HV4",
+   "points_earned_may": 11.2,
+   "cumulative_points_april": 1280,
+   "cumulative_points_may": 1291,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 71,
+   "identifier": "casweeney#8557",
+   "wpl_id": "C45W3",
+   "points_earned_may": 1.2,
+   "cumulative_points_april": 1191,
+   "cumulative_points_may": 1192,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 72,
+   "identifier": "OnchainGuruu",
+   "wpl_id": "0CH41N",
+   "points_earned_may": 3.12,
+   "cumulative_points_april": 1161,
+   "cumulative_points_may": 1164,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 73,
+   "identifier": "flaxsed",
+   "wpl_id": "FL4X53D",
+   "points_earned_may": 11.16,
+   "cumulative_points_april": 1137,
+   "cumulative_points_may": 1148,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 74,
+   "identifier": "DefiMad_man",
+   "wpl_id": "D3F1M4",
+   "points_earned_may": 1.28,
+   "cumulative_points_april": 1035,
+   "cumulative_points_may": 1037,
+   "tier": "Red Wolf 990",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 75,
+   "identifier": "Djani",
+   "wpl_id": "DJ4N1",
+   "points_earned_may": 2.4,
+   "cumulative_points_april": 914,
+   "cumulative_points_may": 916,
+   "tier": "Puppy 330",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 76,
+   "identifier": "firat_yt",
+   "wpl_id": "F1R47Y",
+   "points_earned_may": 4.752,
+   "cumulative_points_april": 892,
+   "cumulative_points_may": 897,
+   "tier": "Puppy 330",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 77,
+   "identifier": "web3gurung",
+   "wpl_id": "W3B3GR",
+   "points_earned_may": 1.6,
+   "cumulative_points_april": 811,
+   "cumulative_points_may": 813,
+   "tier": "Puppy 330",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 78,
+   "identifier": "aleksander100",
+   "wpl_id": "4L3K51",
+   "points_earned_may": 0.48,
+   "cumulative_points_april": 667,
+   "cumulative_points_may": 667,
+   "tier": "Puppy 330",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 79,
+   "identifier": "mataleone",
+   "wpl_id": "M4T4L3",
+   "points_earned_may": 3.2,
+   "cumulative_points_april": 564,
+   "cumulative_points_may": 567,
+   "tier": "Puppy 330",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 80,
+   "identifier": "nggax100",
+   "wpl_id": "N6G4X1",
+   "points_earned_may": 1.6,
+   "cumulative_points_april": 513,
+   "cumulative_points_may": 515,
+   "tier": "Puppy 330",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 81,
+   "identifier": "Emre",
+   "wpl_id": "3MR3",
+   "points_earned_may": 2.4,
+   "cumulative_points_april": 476,
+   "cumulative_points_may": 478,
+   "tier": "Puppy 330",
+   "new_tier_reached": null
+  },
+  {
+   "rank": 82,
+   "identifier": "BirthdayBoi",
+   "wpl_id": "B1RTH",
+   "points_earned_may": 62.5,
+   "cumulative_points_april": 351,
+   "cumulative_points_may": 414,
+   "tier": "Puppy 330",
+   "new_tier_reached": "Puppy 330"
+  },
+  {
+   "rank": 83,
+   "identifier": "reemjie76",
+   "wpl_id": "R33MJ1",
+   "points_earned_may": 44.928,
+   "cumulative_points_april": 243,
+   "cumulative_points_may": 288,
+   "tier": null,
+   "new_tier_reached": null
+  },
+  {
+   "rank": 84,
+   "identifier": "0xzenitsu",
+   "wpl_id": "0XZ3N1",
+   "points_earned_may": 18.56,
+   "cumulative_points_april": 233,
+   "cumulative_points_may": 252,
+   "tier": null,
+   "new_tier_reached": null
+  },
+  {
+   "rank": 85,
+   "identifier": "jejom43",
+   "wpl_id": "J3J0M4",
+   "points_earned_may": 2,
+   "cumulative_points_april": 248,
+   "cumulative_points_may": 250,
+   "tier": null,
+   "new_tier_reached": null
+  },
+  {
+   "rank": 86,
+   "identifier": "kawaka_a",
+   "wpl_id": "K4W4K4",
+   "points_earned_may": 4,
+   "cumulative_points_april": 219,
+   "cumulative_points_may": 223,
+   "tier": null,
+   "new_tier_reached": null
+  },
+  {
+   "rank": 87,
+   "identifier": "behtin",
+   "wpl_id": "B3H71N",
+   "points_earned_may": 3.2,
+   "cumulative_points_april": 201,
+   "cumulative_points_may": 204,
+   "tier": null,
+   "new_tier_reached": null
+  },
+  {
+   "rank": 88,
+   "identifier": "weee444",
+   "wpl_id": "W3334",
+   "points_earned_may": 1.6,
+   "cumulative_points_april": 176,
+   "cumulative_points_may": 178,
+   "tier": null,
+   "new_tier_reached": null
+  },
+  {
+   "rank": 89,
+   "identifier": "jonaso55",
+   "wpl_id": "J0N4S5",
+   "points_earned_may": 4.8,
+   "cumulative_points_april": 166,
+   "cumulative_points_may": 171,
+   "tier": null,
+   "new_tier_reached": null
+  },
+  {
+   "rank": 90,
+   "identifier": "only1temmy.",
+   "wpl_id": "01T3MY",
+   "points_earned_may": 1.6,
+   "cumulative_points_april": 122,
+   "cumulative_points_may": 124,
+   "tier": null,
+   "new_tier_reached": null
+  },
+  {
+   "rank": 91,
+   "identifier": "mr.karahanli_emre_",
+   "wpl_id": "M7K4R4",
+   "points_earned_may": 1.6,
+   "cumulative_points_april": 96,
+   "cumulative_points_may": 98,
+   "tier": null,
+   "new_tier_reached": null
+  },
+  {
+   "rank": 92,
+   "identifier": "tadev0",
+   "wpl_id": "T4D3V01",
+   "points_earned_may": 0.8,
+   "cumulative_points_april": 85,
+   "cumulative_points_may": 86,
+   "tier": null,
+   "new_tier_reached": null
+  },
+  {
+   "rank": 93,
+   "identifier": "Fortizo#0",
+   "wpl_id": "F0R7Z0",
+   "points_earned_may": 1.6,
+   "cumulative_points_april": 50,
+   "cumulative_points_may": 52,
+   "tier": null,
+   "new_tier_reached": null
+  },
+  {
+   "rank": 94,
+   "identifier": "mrtcn.eth",
+   "wpl_id": "MRTCN3T",
+   "points_earned_may": 0.8,
+   "cumulative_points_april": 39,
+   "cumulative_points_may": 40,
+   "tier": null,
+   "new_tier_reached": null
+  }
+ ]
+}
