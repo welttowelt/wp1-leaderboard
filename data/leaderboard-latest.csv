@@ -1,95 +1,88 @@
-rank,identifier,wpl_id,may,leaderboard_april,leaderboard_may,tier,new_tier
-1,nejc,N3JX1,7.68,11728,11735,Shadow Wolf 9240,
-2,Cudan,B0L3X7,144,11061,11205,Shadow Wolf 9240,
-3,nurstar,NUR57R,4.8,10210,10215,Shadow Wolf 9240,
-4,lordcumberlord,L0RDCL,105.6,10100,10206,Shadow Wolf 9240,
-5,calcutator,C4LCV7,7.7,9187,9195,Fire Wolf 6930,
-6,juanfueyo,JUFU3YO,164.88,8415,8580,Fire Wolf 6930,
-7,tsubasap2e,T5UB2E,54.208,8138,8193,Fire Wolf 6930,
-8,maxxng,M4XXNGG,24.32,8138,8163,Fire Wolf 6930,
-9,yoyo.stark,Y0Y057,84,7723,7807,Fire Wolf 6930,
-10,Baseddesigner,B453D3S,48,7386,7434,Fire Wolf 6930,
-11,samrendra.singh,S4MR3N,12.96,7274,7287,Fire Wolf 6930,
-12,karlostoteles,K4RL057,39.2,6971,7010,Fire Wolf 6930,
-13,buremo,BVR3M0,46.05,6645,6691,Celestial Wolf 4950,
-14,nehkee,N3HK33,9.84,6509,6519,Celestial Wolf 4950,
-15,julia457,JUL145,0.92,6109,6110,Celestial Wolf 4950,
-16,0xredman,0XR3D5,8.96,5874,5883,Celestial Wolf 4950,
-17,MemeeJunkie,M3M3J,1.12,5341,5342,Celestial Wolf 4950,
-18,raizo007.,R41Z007,10.56,5235,5246,Celestial Wolf 4950,
-19,marc,VM4RC,142.48,5008,5150,Celestial Wolf 4950,
-20,alex_pashevich,4L3XP4,2.32,5083,5085,Celestial Wolf 4950,
-21,akiraonstarknet,4K1R40N,54.72,4987,5042,Celestial Wolf 4950,
-22,gtf.eth_78846,G7F7H7,1.14,4690,4691,Gray Wolf 3300,
-23,nadai02010,N4D4I2,45.15,4589,4634,Gray Wolf 3300,
-24,Sefirot,S3F1R0T,84.208,4348,4433,Gray Wolf 3300,
-25,haroldtrk,H4R0LDT,73.68,4354,4427,Gray Wolf 3300,
-26,ollie.eth,01137H,1.28,4374,4375,Gray Wolf 3300,
-27,Mentor,M3NT0,22.4,4320,4342,Gray Wolf 3300,
-28,hq2403,HQ2403_,161.12,4146,4307,Gray Wolf 3300,
-29,fafqt,F4FQT12,43.2,3947,3990,Gray Wolf 3300,
-30,Tunn1790,7UNN1,20.2,3878,3898,Gray Wolf 3300,
-31,raschel,R45CH,14.4,3764,3778,Gray Wolf 3300,
-32,agrozold,4GR0Z1,30.72,3670,3701,Gray Wolf 3300,
-33,Highheat,H1GHH34,21.84,3662,3684,Gray Wolf 3300,
-34,tony.stark,T0N7Y5,6.4,3598,3604,Gray Wolf 3300,
-35,hamd1st,H4MD15,0.96,3562,3563,Gray Wolf 3300,
-36,Calebux,C4L3B0,0.84,3428,3429,Gray Wolf 3300,
-37,crypto.stark,CRYP70,1.016,3296,3297,Arctic Wolf 1980,
-38,evans007,3V4N07,0.592,3276,3277,Arctic Wolf 1980,
-39,OutSmth,0U75MTH,7.2,2975,2982,Arctic Wolf 1980,
-40,recipromancer,R3C1PR,1.6,2972,2974,Arctic Wolf 1980,
-41,degenx_renegade,D3G3N,0.048,2931,2931,Arctic Wolf 1980,
-42,alexiaai,4L3X14,1.6224,2923,2925,Arctic Wolf 1980,
-43,0xendrit,3NDR,12.8,2837,2850,Arctic Wolf 1980,
-44,oshioke_salaki,05H10K,0.3072,2760,2760,Arctic Wolf 1980,
-45,khemmie_ray,KH3M13,6.16,2638,2644,Arctic Wolf 1980,
-46,uche3084,UCH33,99.84,2464,2563,Arctic Wolf 1980,
-47,phil26,PH1L26,41.76,2418,2460,Arctic Wolf 1980,
-48,Greek,GR33K,4,2241,2245,Arctic Wolf 1980,
-49,nick_you_,N1CKY0,1.28,2217,2219,Arctic Wolf 1980,
-50,DmytSin,DMY75IN,24.96,2006,2031,Arctic Wolf 1980,
-51,JavyTechy,J4VYT3C,4.96,2003,2008,Arctic Wolf 1980,
-52,0xSimeon,0XS1M34,0.8,2003,2003,Arctic Wolf 1980,
-53,gaetbout,G43T8U,1.6,1959,1961,Red Wolf 990,
-54,antoine_argent.xyz,4NT01N,3.6,1948,1952,Red Wolf 990,
-55,KaCaGo,K4C4G0,36.8,1890,1927,Red Wolf 990,
-56,aluxe_,4LUX3,31.68,1895,1927,Red Wolf 990,
-57,sakshimishra_,54K5H,44.8,1819,1864,Red Wolf 990,
-58,Zoccazica,Z0CC4Z,18.72,1680,1699,Red Wolf 990,
-59,koi_sats,K015AT5,3.2,1653,1656,Red Wolf 990,
-60,eito1951,31T0F1V,10.72,1638,1649,Red Wolf 990,
-61,senku_stark,53NKU5,14.4,1615,1629,Red Wolf 990,
-62,gabecartridge,G4B3CR,1.6,1587,1589,Red Wolf 990,
-63,0xabout,0X4B0UT,0.32,1587,1587,Red Wolf 990,
-64,2cosmonautes,2C05MN,1.6,1561,1563,Red Wolf 990,
-65,auri_0x,4UR10XX,10.4,1546,1556,Red Wolf 990,
-66,jc3910,JC391X,79.5,1377,1457,Red Wolf 990,
-67,kenzman,K3NZM,5.76,1437,1442,Red Wolf 990,
-68,gruglikesrocks,GRUG1K3,9.6,1430,1440,Red Wolf 990,
-69,Vlladezy,V114D3ZY,2.08,1354,1356,Red Wolf 990,
-70,hashvalue,H45HV4,11.2,1280,1291,Red Wolf 990,
-71,casweeney#8557,C45W3,1.2,1191,1192,Red Wolf 990,
-72,OnchainGuruu,0CH41N,3.12,1161,1164,Red Wolf 990,
-73,flaxsed,FL4X53D,11.16,1137,1148,Red Wolf 990,
-74,DefiMad_man,D3F1M4,1.28,1035,1037,Red Wolf 990,
-75,Djani,DJ4N1,2.4,914,916,Puppy 330,
-76,firat_yt,F1R47Y,4.752,892,897,Puppy 330,
-77,web3gurung,W3B3GR,1.6,811,813,Puppy 330,
-78,aleksander100,4L3K51,0.48,667,667,Puppy 330,
-79,mataleone,M4T4L3,3.2,564,567,Puppy 330,
-80,nggax100,N6G4X1,1.6,513,515,Puppy 330,
-81,Emre,3MR3,2.4,476,478,Puppy 330,
-82,BirthdayBoi,B1RTH,62.5,351,414,Puppy 330,Puppy 330
-83,reemjie76,R33MJ1,44.928,243,288,,
-84,0xzenitsu,0XZ3N1,18.56,233,252,,
-85,jejom43,J3J0M4,2,248,250,,
-86,kawaka_a,K4W4K4,4,219,223,,
-87,behtin,B3H71N,3.2,201,204,,
-88,weee444,W3334,1.6,176,178,,
-89,jonaso55,J0N4S5,4.8,166,171,,
-90,only1temmy.,01T3MY,1.6,122,124,,
-91,mr.karahanli_emre_,M7K4R4,1.6,96,98,,
-92,tadev0,T4D3V01,0.8,85,86,,
-93,Fortizo#0,F0R7Z0,1.6,50,52,,
-94,mrtcn.eth,MRTCN3T,0.8,39,40,,
+rank,identifier,wpl_id,col_2,leaderboard_may,leaderboard_june,tier
+1,nejc,N3JX1,31.15,11735,11766,Shadow Wolf 9240
+2,Cudan,B0L3X7,72,11205,11277,Shadow Wolf 9240
+3,lordcumberlord,L0RDCL,124.6,10206,10330,Shadow Wolf 9240
+4,calcutator,C4LCV7,6.5,9195,9201,Fire Wolf 6930
+5,juanfueyo,JUFU3YO,108,8580,8688,Fire Wolf 6930
+6,paulemmanuelng,P4U3MN,1.28,8556,8557,Fire Wolf 6930
+7,tsubasap2e,T5UB2E,43.904,8193,8237,Fire Wolf 6930
+8,maxxng,M4XXNGG,28.16,8192,8221,Fire Wolf 6930
+9,yoyo.stark,Y0Y057,18,7807,7825,Fire Wolf 6930
+10,Baseddesigner,B453D3S,26,7434,7460,Fire Wolf 6930
+11,samrendra.singh,S4MR3N,10.08,7287,7297,Fire Wolf 6930
+12,karlostoteles,K4RL057,20.8,7010,7031,Fire Wolf 6930
+13,buremo,BVR3M0,39.2,6691,6730,Celestial Wolf 4950
+14,nehkee,N3HK33,2.8,6519,6522,Celestial Wolf 4950
+15,0xredman,0XR3D5,3.36,5883,5886,Celestial Wolf 4950
+16,MemeeJunkie,M3M3J,6.16,5342,5348,Celestial Wolf 4950
+17,raizo007.,R41Z007,5.76,5246,5252,Celestial Wolf 4950
+18,marc,VM4RC,124.8,5150,5275,Celestial Wolf 4950
+19,alex_pashevich,4L3XP4,2.24,5085,5087,Celestial Wolf 4950
+20,akiraonstarknet,4K1R40N,42.24,5042,5084,Celestial Wolf 4950
+21,gtf.eth_78846,G7F7H7,0.756,4691,4692,Gray Wolf 3300
+22,nadai02010,N4D4I2,23.45,4634,4657,Gray Wolf 3300
+23,Sefirot,S3F1R0T,93.328,4433,4526,Gray Wolf 3300
+24,haroldtrk,H4R0LDT,61.68,4427,4489,Gray Wolf 3300
+25,Mentor,M3NT0,17.6,4342,4360,Gray Wolf 3300
+26,hq2403,HQ2403_,166.88,4307,4474,Gray Wolf 3300
+27,fafqt,F4FQT12,19.2,3990,4009,Gray Wolf 3300
+28,Tunn1790,7UNN1,31,3898,3929,Gray Wolf 3300
+29,raschel,R45CH,4.8,3778,3783,Gray Wolf 3300
+30,agrozold,4GR0Z1,9.92,3701,3711,Gray Wolf 3300
+31,Highheat,H1GHH34,4.76,3684,3689,Gray Wolf 3300
+32,tony.stark,T0N7Y5,12,3604,3616,Gray Wolf 3300
+33,hamd1st,H4MD15,15.2,3563,3578,Gray Wolf 3300
+34,immanuel_olivia,1MM4N0,0.168,3495,3495,Gray Wolf 3300
+35,Calebux,C4L3B0,0.36,3429,3430,Gray Wolf 3300
+36,crypto.stark,CRYP70,0.72,3297,3298,Arctic Wolf 1980
+37,evans007,3V4N07,0.624,3277,3277,Arctic Wolf 1980
+38,OutSmth,0U75MTH,10.8,2982,2993,Arctic Wolf 1980
+39,recipromancer,R3C1PR,2.4,2974,2976,Arctic Wolf 1980
+40,degenx_renegade,D3G3N,0.036,2931,2931,Arctic Wolf 1980
+41,alexiaai,4L3X14,0.9152,2925,2925,Arctic Wolf 1980
+42,0xendrit,3NDR,1.6,2850,2851,Arctic Wolf 1980
+43,oshioke_salaki,05H10K,0.0096,2760,2760,Arctic Wolf 1980
+44,khemmie_ray,KH3M13,5.32,2644,2649,Arctic Wolf 1980
+45,uche3084,UCH33,90.9,2563,2654,Arctic Wolf 1980
+46,manoah1,M4N04H,1.04,2557,2558,Arctic Wolf 1980
+47,phil26,PH1L26,135.04,2460,2595,Arctic Wolf 1980
+48,gianfrancobuilder,614NF,4,2443,2447,Arctic Wolf 1980
+49,Greek,GR33K,6.08,2245,2251,Arctic Wolf 1980
+50,nick_you_,N1CKY0,46.848,2219,2265,Arctic Wolf 1980
+51,poolcleaner,P00LC34,1.92,2065,2067,Arctic Wolf 1980
+52,DmytSin,DMY75IN,8.64,2031,2040,Arctic Wolf 1980
+53,JavyTechy,J4VYT3C,1.28,2008,2010,Arctic Wolf 1980
+54,0xSimeon,0XS1M34,0.8,2003,2004,Arctic Wolf 1980
+55,gaetbout,G43T8U,1.6,1961,1962,Red Wolf 990
+56,antoine_argent.xyz,4NT01N,3.6,1952,1955,Red Wolf 990
+57,KaCaGo,K4C4G0,34.56,1927,1961,Red Wolf 990
+58,aluxe_,4LUX3,15.84,1927,1942,Red Wolf 990
+59,sakshimishra_,54K5H,8,1864,1872,Red Wolf 990
+60,eito1951,31T0F1V,16.96,1649,1666,Red Wolf 990
+61,2cosmonautes,2C05MN,2.4,1563,1565,Red Wolf 990
+62,jc3910,JC391X,96,1457,1553,Red Wolf 990
+63,kenzman,K3NZM,1.92,1442,1444,Red Wolf 990
+64,gruglikesrocks,GRUG1K3,3.2,1440,1443,Red Wolf 990
+65,Vlladezy,V114D3ZY,3.12,1356,1359,Red Wolf 990
+66,hashvalue,H45HV4,3.2,1291,1294,Red Wolf 990
+67,lordsquiddy,L0RD5Q,11.2,1211,1222,Red Wolf 990
+68,OnchainGuruu,0CH41N,0.24,1164,1165,Red Wolf 990
+69,flaxsed,FL4X53D,11.52,1148,1160,Red Wolf 990
+70,DefiMad_man,D3F1M4,0.48,1037,1037,Red Wolf 990
+71,Djani,DJ4N1,8.4,916,924,Puppy 330
+72,firat_yt,F1R47Y,2.592,897,899,Puppy 330
+73,web3gurung,W3B3GR,4.8,813,817,Puppy 330
+74,aleksander100,4L3K51,0.48,667,668,Puppy 330
+75,pikachu,P1K4CH,0.96,563,564,Puppy 330
+76,saurabhshetty,54UR4B,2.24,531,533,Puppy 330
+77,Emre,3MR3,7.2,478,485,Puppy 330
+78,BirthdayBoi,B1RTH,82.5,414,496,Puppy 330
+79,bossprince,B055PR,0.8,322,323,
+80,reemjie76,R33MJ1,39.312,288,328,
+81,0xzenitsu,0XZ3N1,13.44,252,265,
+82,jejom43,J3J0M4,4,250,254,
+83,mztacat_,MZ7AC4T,2.4,192,194,
+84,0xadvocatus,0X4DV0C,2.4,165,167,
+85,only1temmy.,01T3MY,1.6,124,125,
+86,mufettis.eth,MUPH3TT,1.6,92,94,
+87,Sinavk,S1N4VK_,1.6,50,52,
